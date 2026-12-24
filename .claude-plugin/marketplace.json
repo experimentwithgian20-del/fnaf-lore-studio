@@ -1,0 +1,14 @@
+{
+  "name": "fnaf-lore-studio",
+  "owner": {
+    "name": "FNAF Lore Studio"
+  },
+  "plugins": [
+    {
+      "name": "fnaf-lore-studio",
+      "source": "./",
+      "description": "Make dark, original FNAF lore videos: topic, script, 3D look, storyboard and film, voice and sound, checks, title and thumbnail."
+    }
+  ],
+  "description": "FNAF Lore Studio: make dark, original FNAF lore videos with Claude."
+}
